@@ -21,9 +21,19 @@ Keys | Description
 | M | Map |
 
 
-## Mod Hotkeys~
+## Mod Hotkeys
 
- ### Aidanamite Barrel Roll
+### TheKlander Hotkey Extension (in progress)
+
+Keys | Description
+-- | --
+X | Open Viking Menu
+F | Open Dragon Menu (while dismounted dragon)
+Right Shift | Open Emote 
+D | Drag reel during fishing
+Tab | Open Store
+
+### Aidanamite Barrel Roll
 
 Keys | Description
 -- | --
