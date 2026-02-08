@@ -33,19 +33,19 @@ Right Shift | Open Emote
 D | Drag reel during fishing
 Tab | Open Store
 
-### Aidanamite Barrel Roll
+### [Aidanamite Barrel Roll](https://github.com/Aidanamite/BarrelRoll)
 
 Keys | Description
 -- | --
 Q | Barrel roll while flying
 
-### Aidanamite Client Bugfixes
+### [Aidanamite Client Bugfixes](https://github.com/Aidanamite/Bugfixes)
 
 Keys | Description
 -- | --
 KeypadMultiply | ForceInteractable (forcing the visible menu to be active)
 
-### Aidanamite First Person
+### [Aidanamite First Person](https://github.com/Aidanamite/FirstPerson)
 
 Keys | Description
 -- | --
@@ -53,7 +53,7 @@ KeypadPlus | Toggling first person
 Q | HoldToUnlockMouse (while held will unlock the mouse from the center of the screen)
 E | GeneralInteract (press whatever button appears in the lower middle of the screen)
 
-### Aidanamite HandyTweaks
+### [Aidanamite HandyTweaks](https://github.com/Aidanamite/HandyTweaks)
 
 Keys | Description
 -- | --
@@ -63,10 +63,7 @@ Left Alt | DontApplyTextures (keep the previous equipped item's texture when equ
 
 
 
-
-
-
-### BlazingTwist Debug Camera
+### [BlazingTwist](https://github.com/BlazingTwist/SoD_Modding) Debug Camera
 Keys | Description
 -- | --
 left ctrl + P | Enable/Disable Debug Camera
@@ -80,7 +77,7 @@ left shift | move camera more quickly
 left ctrl + R | reset the camera fov
 left ctrl + left shift + o | toggle camera to orthographic mode
 
-### BlazingTwist Visual Toggles
+### [BlazingTwist](https://github.com/BlazingTwist/SoD_Modding) Visual Toggles
 
 Keys | Description
 -- | --
@@ -89,7 +86,7 @@ left ctrl + left shift + F | Fog On/Off
 left ctrl + left shift + S | SkyboxOn/Off
 left ctrl + left shift + W | Water Off (cannot be turned on again)
 
-### BlazingTwist UI Keybinds
+### [BlazingTwist](https://github.com/BlazingTwist/SoD_Modding) UI Keybinds
 
 Keys | Description
 -- | --
