@@ -23,15 +23,17 @@ Keys | Description
 
 ## Mod Hotkeys
 
-### TheKlander Hotkey Extension (in progress)
+### [TheKlander Hotkey Expansion](https://github.com/TheKlander/HotkeyExpansion)
 
 Keys | Description
 -- | --
-X | Open Viking Menu
-F | Open Dragon Menu (while dismounted dragon)
-Right Shift | Open Emote 
+E | Toggle Flight Suit
 D | Drag reel during fishing
-Tab | Open Store
+F | Toggle Dragon Menu (while dismounted dragon)
+K | Open Viking Customization
+X | Toggle Viking Menu
+Right Bracket "]" | Toggle Store
+Right Shift | Toggle Emote 
 
 ### [Aidanamite Barrel Roll](https://github.com/Aidanamite/BarrelRoll)
 
